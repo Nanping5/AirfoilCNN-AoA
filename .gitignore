@@ -80,3 +80,5 @@ logs/
 .spec-workflow/approvals/
 .spec-workflow/archive/
 .spec-workflow/steering/
+./vscode
+.spec-workflow/
